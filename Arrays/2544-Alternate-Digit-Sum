@@ -1,0 +1,8 @@
+class Solution(object):
+    def alternateDigitSum(self, n):
+        plus = True
+        res = 0
+        for num in map(int, str(n)):
+            res += num * 1 if plus else num * -1
+            plus = not plus
+        return res
